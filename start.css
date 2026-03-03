@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    text-align: center;
+    background-color:#548687;
+}
+ .back{
+    height: 70vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+ 
+
+#start{
+    padding: 1rem;
+    font-size: 2.25rem;
+    background-color: #191913;
+    color: #f30ae7;
+    border-radius: 1rem;
+    border: none;
+    margin-top: vmin;
+    border: 4px solid rgba(220, 15, 234, 0.2);
+    backdrop-filter: blur(20px);
+}
+
+p {
+    font-size: 6vmin ;
+    font-weight: 500;
+    color: #0f0902;
+   
+    
+}
